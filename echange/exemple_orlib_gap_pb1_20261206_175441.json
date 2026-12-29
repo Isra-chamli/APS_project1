@@ -1,0 +1,104 @@
+{
+ "version": 2,
+ "scenario": "exemple_orlib_gap_pb1_20261206_175441",
+ "instance": "exemple_orlib_gap_pb1",
+ "methode_de_depart": "Exacte (MILP)",
+ "modifiee_manuellement": false,
+ "cout_total": 163.0,
+ "cout_unitaire": null,
+ "entrepots": [
+  {
+   "id": "E1",
+   "nom": "Agent 1",
+   "lat": null,
+   "lon": null,
+   "capacite": 70
+  },
+  {
+   "id": "E2",
+   "nom": "Agent 2",
+   "lat": null,
+   "lon": null,
+   "capacite": 70
+  },
+  {
+   "id": "E3",
+   "nom": "Agent 3",
+   "lat": null,
+   "lon": null,
+   "capacite": 70
+  }
+ ],
+ "points_vente": [
+  {
+   "id": "P1",
+   "lat": null,
+   "lon": null,
+   "demande": 19.0,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P2",
+   "lat": null,
+   "lon": null,
+   "demande": 18.7,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P3",
+   "lat": null,
+   "lon": null,
+   "demande": 13.7,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P4",
+   "lat": null,
+   "lon": null,
+   "demande": 12.3,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P5",
+   "lat": null,
+   "lon": null,
+   "demande": 16.0,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P6",
+   "lat": null,
+   "lon": null,
+   "demande": 11.7,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P7",
+   "lat": null,
+   "lon": null,
+   "demande": 18.3,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P8",
+   "lat": null,
+   "lon": null,
+   "demande": 7.7,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P9",
+   "lat": null,
+   "lon": null,
+   "demande": 20.3,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P10",
+   "lat": null,
+   "lon": null,
+   "demande": 17.3,
+   "entrepot": "E3"
+  }
+ ]
+}

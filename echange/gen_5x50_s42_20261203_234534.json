@@ -1,0 +1,398 @@
+{
+ "version": 2,
+ "scenario": "gen_5x50_s42_20261203_234534",
+ "instance": "gen_5x50_s42",
+ "methode_de_depart": "Exacte (MILP)",
+ "modifiee_manuellement": false,
+ "cout_total": 9850.01,
+ "cout_unitaire": 0.05,
+ "entrepots": [
+  {
+   "id": "E1",
+   "nom": "Tunis",
+   "lat": 36.8061,
+   "lon": 10.1592,
+   "capacite": 638
+  },
+  {
+   "id": "E2",
+   "nom": "Sfax",
+   "lat": 34.755,
+   "lon": 10.7788,
+   "capacite": 550
+  },
+  {
+   "id": "E3",
+   "nom": "Sousse",
+   "lat": 35.791,
+   "lon": 10.614,
+   "capacite": 786
+  },
+  {
+   "id": "E4",
+   "nom": "Bizerte",
+   "lat": 37.2726,
+   "lon": 9.8637,
+   "capacite": 702
+  },
+  {
+   "id": "E5",
+   "nom": "Gabès",
+   "lat": 33.8797,
+   "lon": 10.0829,
+   "capacite": 912
+  }
+ ],
+ "points_vente": [
+  {
+   "id": "P1",
+   "lat": 34.5467,
+   "lon": 8.7899,
+   "demande": 43,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P2",
+   "lat": 33.9501,
+   "lon": 9.9711,
+   "demande": 84,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P3",
+   "lat": 34.5962,
+   "lon": 10.8918,
+   "demande": 60,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P4",
+   "lat": 37.2423,
+   "lon": 9.7679,
+   "demande": 67,
+   "entrepot": "E4"
+  },
+  {
+   "id": "P5",
+   "lat": 36.7768,
+   "lon": 10.1158,
+   "demande": 98,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P6",
+   "lat": 33.4298,
+   "lon": 10.5548,
+   "demande": 27,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P7",
+   "lat": 34.4946,
+   "lon": 9.1012,
+   "demande": 24,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P8",
+   "lat": 33.8032,
+   "lon": 9.9779,
+   "demande": 98,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P9",
+   "lat": 36.9693,
+   "lon": 10.1629,
+   "demande": 52,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P10",
+   "lat": 36.6063,
+   "lon": 9.2776,
+   "demande": 53,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P11",
+   "lat": 35.2515,
+   "lon": 8.7302,
+   "demande": 49,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P12",
+   "lat": 35.6975,
+   "lon": 10.1328,
+   "demande": 83,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P13",
+   "lat": 35.8635,
+   "lon": 10.7418,
+   "demande": 72,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P14",
+   "lat": 33.3934,
+   "lon": 10.5947,
+   "demande": 10,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P15",
+   "lat": 35.632,
+   "lon": 10.0294,
+   "demande": 74,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P16",
+   "lat": 34.3887,
+   "lon": 9.0042,
+   "demande": 61,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P17",
+   "lat": 35.8252,
+   "lon": 9.8476,
+   "demande": 70,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P18",
+   "lat": 36.8244,
+   "lon": 10.2679,
+   "demande": 79,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P19",
+   "lat": 34.859,
+   "lon": 10.7077,
+   "demande": 60,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P20",
+   "lat": 34.0087,
+   "lon": 10.0713,
+   "demande": 49,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P21",
+   "lat": 35.0,
+   "lon": 8.6921,
+   "demande": 87,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P22",
+   "lat": 35.7914,
+   "lon": 10.9336,
+   "demande": 35,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P23",
+   "lat": 34.7638,
+   "lon": 10.8538,
+   "demande": 60,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P24",
+   "lat": 33.9485,
+   "lon": 10.0007,
+   "demande": 46,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P25",
+   "lat": 33.8227,
+   "lon": 9.9206,
+   "demande": 12,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P26",
+   "lat": 36.6596,
+   "lon": 9.1819,
+   "demande": 52,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P27",
+   "lat": 35.237,
+   "lon": 8.9298,
+   "demande": 23,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P28",
+   "lat": 34.6765,
+   "lon": 10.748,
+   "demande": 44,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P29",
+   "lat": 36.2329,
+   "lon": 10.5316,
+   "demande": 42,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P30",
+   "lat": 33.94,
+   "lon": 9.9642,
+   "demande": 97,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P31",
+   "lat": 35.8749,
+   "lon": 10.0466,
+   "demande": 34,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P32",
+   "lat": 37.13,
+   "lon": 9.8392,
+   "demande": 75,
+   "entrepot": "E4"
+  },
+  {
+   "id": "P33",
+   "lat": 36.7491,
+   "lon": 10.306,
+   "demande": 18,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P34",
+   "lat": 36.7952,
+   "lon": 9.2157,
+   "demande": 28,
+   "entrepot": "E4"
+  },
+  {
+   "id": "P35",
+   "lat": 34.2131,
+   "lon": 8.7908,
+   "demande": 26,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P36",
+   "lat": 35.7149,
+   "lon": 10.1033,
+   "demande": 75,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P37",
+   "lat": 34.7041,
+   "lon": 10.6065,
+   "demande": 63,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P38",
+   "lat": 33.383,
+   "lon": 10.7039,
+   "demande": 47,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P39",
+   "lat": 35.8835,
+   "lon": 10.8595,
+   "demande": 40,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P40",
+   "lat": 35.734,
+   "lon": 10.501,
+   "demande": 63,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P41",
+   "lat": 34.9635,
+   "lon": 8.9253,
+   "demande": 62,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P42",
+   "lat": 37.0494,
+   "lon": 9.7177,
+   "demande": 12,
+   "entrepot": "E4"
+  },
+  {
+   "id": "P43",
+   "lat": 35.8057,
+   "lon": 10.3995,
+   "demande": 81,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P44",
+   "lat": 36.7922,
+   "lon": 9.0316,
+   "demande": 54,
+   "entrepot": "E4"
+  },
+  {
+   "id": "P45",
+   "lat": 34.4702,
+   "lon": 8.6581,
+   "demande": 53,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P46",
+   "lat": 34.3382,
+   "lon": 8.7589,
+   "demande": 57,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P47",
+   "lat": 33.9036,
+   "lon": 10.0762,
+   "demande": 85,
+   "entrepot": "E5"
+  },
+  {
+   "id": "P48",
+   "lat": 37.0188,
+   "lon": 9.7971,
+   "demande": 60,
+   "entrepot": "E4"
+  },
+  {
+   "id": "P49",
+   "lat": 34.7821,
+   "lon": 11.0252,
+   "demande": 35,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P50",
+   "lat": 35.3174,
+   "lon": 8.7551,
+   "demande": 79,
+   "entrepot": "E3"
+  }
+ ]
+}

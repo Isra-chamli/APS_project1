@@ -1,0 +1,50 @@
+PROJET APS - VERSION 3 : MODULE 1 (affectation) + MODULE 2 (tournees bi-objectif) + LIEN ENTRE LES MODULES
+
+1) Installer (une seule fois) :
+   pip install pulp==2.9.0 numpy pandas matplotlib streamlit plotly openpyxl
+
+2) Tableau de bord (les deux modules) :
+   python -m streamlit run app.py
+   Onglets : 1 Parametres -> 2 Comparaison -> 3 Decision (valide l'affectation, ecrit echange/*.json)
+             -> 4 Tournees (Module 2, tableau de bord 2) -> 5 Plan final -> Aide
+
+3) Verifications et experimentations :
+   python exemple_main.py          petit exemple verifie a la main (Module 1, 32 affectations)
+   python test_integration.py      bout en bout : M1 -> fichier d'echange -> M2 -> indicateurs,
+                                   et recalcul des SEULS entrepots modifies
+   python comparer.py              Module 1, 3 tailles (3x20, 5x50, 10x200), 10 executions du genetique
+   python comparer_orlib.py gapa.txt   Module 1, benchmark OR-Library (source A)
+   python comparer_tsp.py          Module 2, 3 tailles (10, 20, 40 arrets), 10 executions
+   python comparer_tsp.py kroA100.tsp kroB100.tsp   Module 2, benchmark TSPLIB (d = kroA, t = kroB)
+
+NOUVEAUTES DE LA VERSION 3
+Module 1 : borne inferieure (relaxation lineaire) et ecart a la borne ; 1 a 10 executions de l'algorithme
+  genetique (meilleure, moyenne, ecart-type) ; import de donnees reelles par 2 fichiers CSV (source C) avec
+  nettoyage ; export CSV de la comparaison.
+Module 2 (nouveau) : TSP bi-objectif distance / temps (matrices d et t, facteur de congestion 1 a 1,5, temps de
+  service constant), 3 methodes de natures differentes :
+    1. somme ponderee : plus proche voisin + 2-opt + Or-opt, lambda de 0 a 1
+    2. NSGA-II : permutations, croisement OX, mutation (inversion / echange / insertion), tri par non-dominance
+    3. exact epsilon-contrainte (CBC, tournees de 12 arrets ou moins) ou recherche locale de Pareto (au-dela)
+  Tableau de bord 2 : front de Pareto avec les 3 methodes superposees, clic sur un point pour choisir le
+  compromis, carte de la tournee et sequence de visites, indicateurs de qualite (hypervolume, contribution),
+  synthese par entrepot et totaux du reseau.
+Lien : fichier d'echange JSON/CSV (identifiant de scenario, entrepots, points, entrepot affecte) ; le Module 2 ne
+  lit que ce fichier ; si l'affectation est modifiee, seuls les entrepots concernes sont recalcules ; indicateurs
+  consolides, scenarios enregistres et compares (dossier scenarios/), export Excel et CSV du plan ; retour
+  facultatif : comparaison des couts de tournee avec les c_ij et relance du Module 1 avec couts corriges.
+
+Fichiers :
+  app.py, ui_module2.py, ui_commun.py                       interface
+  donnees.py, orlib.py, evaluation.py                       donnees et evaluation du Module 1
+  methode_exacte.py, heuristique.py, genetique.py           methodes du Module 1
+  tsp_donnees.py, tsp_methodes.py                           donnees et methodes du Module 2
+  echange.py, plan.py                                       lien entre modules, plan, scenarios, export
+  comparer.py, comparer_orlib.py, comparer_tsp.py,
+  exemple_main.py, test_integration.py                      experimentation et tests
+  .streamlit/config.toml                                    theme sombre (a conserver tel quel)
+
+Reste a faire cote rapport (non logiciel) : revue de litterature (T1), description des donnees (T2),
+pseudo-codes et reglage des parametres (T3), discussion des resultats (T5), rapport et soutenance (T6).
+Non implemente (facultatif dans le cahier) : cout fixe d'ouverture f_j (localisation-affectation) et
+capacite du vehicule (VRP).

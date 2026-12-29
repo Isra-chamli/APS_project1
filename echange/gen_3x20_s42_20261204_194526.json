@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "scenario": "gen_3x20_s42_20261204_194526",
+ "instance": "gen_3x20_s42",
+ "methode_de_depart": "Exacte (MILP)",
+ "modifiee_manuellement": false,
+ "cout_total": 7466.44,
+ "cout_unitaire": 0.05,
+ "entrepots": [
+  {
+   "id": "E1",
+   "nom": "Tunis",
+   "lat": 36.8061,
+   "lon": 10.1592,
+   "capacite": 398
+  },
+  {
+   "id": "E2",
+   "nom": "Sfax",
+   "lat": 34.755,
+   "lon": 10.7788,
+   "capacite": 533
+  },
+  {
+   "id": "E3",
+   "nom": "Sousse",
+   "lat": 35.791,
+   "lon": 10.614,
+   "capacite": 459
+  }
+ ],
+ "points_vente": [
+  {
+   "id": "P1",
+   "lat": 36.6826,
+   "lon": 9.1775,
+   "demande": 79,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P2",
+   "lat": 35.9019,
+   "lon": 10.9467,
+   "demande": 50,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P3",
+   "lat": 33.5191,
+   "lon": 10.5701,
+   "demande": 68,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P4",
+   "lat": 35.7353,
+   "lon": 9.9562,
+   "demande": 30,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P5",
+   "lat": 35.7625,
+   "lon": 10.8023,
+   "demande": 85,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P6",
+   "lat": 36.9134,
+   "lon": 9.1568,
+   "demande": 42,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P7",
+   "lat": 36.6772,
+   "lon": 9.2598,
+   "demande": 80,
+   "entrepot": "E1"
+  },
+  {
+   "id": "P8",
+   "lat": 35.7419,
+   "lon": 10.1646,
+   "demande": 13,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P9",
+   "lat": 35.109,
+   "lon": 8.7532,
+   "demande": 77,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P10",
+   "lat": 35.8624,
+   "lon": 10.9993,
+   "demande": 43,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P11",
+   "lat": 35.554,
+   "lon": 9.9763,
+   "demande": 21,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P12",
+   "lat": 34.5415,
+   "lon": 8.8615,
+   "demande": 70,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P13",
+   "lat": 33.3848,
+   "lon": 10.5175,
+   "demande": 85,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P14",
+   "lat": 35.9007,
+   "lon": 10.8635,
+   "demande": 36,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P15",
+   "lat": 33.3601,
+   "lon": 10.5434,
+   "demande": 28,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P16",
+   "lat": 33.1314,
+   "lon": 10.452,
+   "demande": 70,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P17",
+   "lat": 34.3342,
+   "lon": 8.7387,
+   "demande": 51,
+   "entrepot": "E2"
+  },
+  {
+   "id": "P18",
+   "lat": 35.7001,
+   "lon": 10.7852,
+   "demande": 20,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P19",
+   "lat": 35.7198,
+   "lon": 10.8544,
+   "demande": 61,
+   "entrepot": "E3"
+  },
+  {
+   "id": "P20",
+   "lat": 34.5367,
+   "lon": 8.899,
+   "demande": 60,
+   "entrepot": "E2"
+  }
+ ]
+}
